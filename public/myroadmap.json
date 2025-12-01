@@ -1,0 +1,66 @@
+{
+  "name": "Frontend Development Roadmap",
+  "description": "Полный путь обучения фронтенд-разработке с нуля до профессионала",
+  "items": [
+    {
+      "id": "1",
+      "title": "HTML & CSS Основы",
+      "description": "Изучите основы HTML и CSS для создания структуры и стилизации веб-страниц",
+      "resources": [
+        "https://developer.mozilla.org/ru/docs/Web/HTML",
+        "https://developer.mozilla.org/ru/docs/Web/CSS",
+        "https://html.spec.whatwg.org/"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "JavaScript Основы",
+      "description": "Научитесь основам JavaScript: переменные, функции, объекты и асинхронное программирование",
+      "resources": [
+        "https://developer.mozilla.org/ru/docs/Web/JavaScript",
+        "https://javascript.info/",
+        "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "React Основы",
+      "description": "Изучите React: компоненты, состояние, пропсы и хуки для построения интерактивных интерфейсов",
+      "resources": [
+        "https://react.dev/",
+        "https://reactjs.org/docs/getting-started.html",
+        "https://egghead.io/lessons/react-create-a-hello-world-react-component"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Git & Version Control",
+      "description": "Овладейте Git для управления версиями кода и совместной разработки",
+      "resources": [
+        "https://git-scm.com/book/ru/v2",
+        "https://github.com/",
+        "https://www.atlassian.com/ru/git/tutorials"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Node.js & Backend",
+      "description": "Научитесь разрабатывать серверное приложение с Node.js и Express",
+      "resources": [
+        "https://nodejs.org/ru/docs/",
+        "https://expressjs.com/",
+        "https://www.youtube.com/watch?v=fBNz5xF-Kx4"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Базы данных & SQL",
+      "description": "Изучите SQL и работу с базами данных PostgreSQL, MongoDB для хранения данных приложения",
+      "resources": [
+        "https://www.postgresql.org/docs/",
+        "https://docs.mongodb.com/",
+        "https://sqlzoo.net/"
+      ]
+    }
+  ]
+}
